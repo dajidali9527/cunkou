@@ -18,7 +18,7 @@ export function DigitalAvatarPage({ onBack }: DigitalAvatarPageProps) {
   const [apiKey, setApiKey] = useState("");
   const [knowledge, setKnowledge] = useState<string[]>(["我的农场介绍.pdf", "活动FAQ.txt"]);
   const [autoReply, setAutoReply] = useState(true);
-  const [prompt, setPrompt] = useState("你是一个友善的城乡体验助手，专注于回答有机农场、乡村民宿和户外活动相关的问题。如果问题超出你的知识范围，请礼貌地说明人不在，稍后再回复。");
+  const [prompt, setPrompt] = useState("你是一个友善的村口儿助手，专注于回答有机农场、乡村民宿和户外活动相关的问题。如果问题超出你的知识范围，请礼貌地说明人不在，稍后再回复。");
   const [showModelPicker, setShowModelPicker] = useState(false);
   const [testMsg, setTestMsg] = useState("");
   const [testResponse, setTestResponse] = useState("");

@@ -52,7 +52,7 @@ export function AdminPage({ onBack }: AdminPageProps) {
           </button>
           <div className="flex-1">
             <h1 className="font-bold text-lg text-white">管理后台</h1>
-            <p className="text-xs text-white/50">城乡体验平台 · 管理员</p>
+            <p className="text-xs text-white/50">村口儿 · 管理员</p>
           </div>
           <div className="w-9 h-9 rounded-full flex items-center justify-center bg-ds-brand">
             <Shield size={17} className="text-ds-text" />
