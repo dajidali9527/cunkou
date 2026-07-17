@@ -225,7 +225,7 @@ npm run build
 ## 项目目录结构
 
 ```
-17ChengXiangV4/
+cunkou/
 ├── public/
 │   ├── avatars/          # 30个演示用户头像 (Frame 14~43.jpg)
 │   ├── backgrounds/      # 首页背景图
@@ -290,7 +290,21 @@ npm run build
 - 路由为自行管理的状态路由，基于 `mainTab` / `subPage` 状态切换页面
 - npm源已配置为国内npmmirror镜像加速下载
 
+## 仓库信息
+
+- **当前仓库**：https://github.com/dajidali9527/cunkou （后续开发推送地址）
+- **代码来源**：https://github.com/dajidali9527/ChengXiangV4 （首版本初始代码）
+- **默认分支**：`master`
+- **Git 代理**：`http://127.0.0.1:7897`（已配置全局 git 代理）
+- **npm 镜像**：`https://registry.npmmirror.com/`（见 `.npmrc`）
+
 ## 更新记录
+
+### 2026-07-17
+- 初始化本工作区：从 `ChengXiangV4` 仓库克隆首版本代码
+- 将 `origin` 远程地址切换为 `cunkou` 仓库，后续代码推送至新仓库
+- 配置 git 全局代理 `http://127.0.0.1:7897`，npm 镜像已为 npmmirror
+- 更新 README 项目目录名为 `cunkou/`，新增「仓库信息」章节便于模型快速上手
 
 ### 2026-05-24
 - 注册页面第一步新增"AI帮我生成新形象"按钮
